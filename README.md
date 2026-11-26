@@ -20,7 +20,7 @@ repositório público, para ser lido por outro agente que faz um resumo diário 
 | `config/tickers.json` | Lista de tickers: `carteira` (suas ações) e `estudo` (ações que você quer acompanhar). |
 | `src/coletar.py` | O programa: busca as cotações na brapi (um ticker por vez) e os proventos na B3, e grava os JSONs em `data/`. |
 | `requirements.txt` | Bibliotecas Python que o programa usa (`requests`, `python-dotenv`, `tzdata`). |
-| `.github/workflows/coletar.yml` | "Receita" do GitHub Actions: roda o programa de segunda a sexta às 18:00 (Brasília) e faz commit dos JSONs. |
+| `.github/workflows/coletar.yml` | "Receita" do GitHub Actions: roda o programa de segunda a sexta às 19:00 (Brasília) e faz commit dos JSONs. |
 | `.env.example` | Modelo do arquivo `.env`, onde fica o seu token quando você roda no seu computador. |
 | `.gitignore` | Lista de arquivos que o Git deve ignorar (inclui o `.env`, para o token nunca ser publicado). |
 
