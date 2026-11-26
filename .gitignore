@@ -1,0 +1,18 @@
+# Segredos: o arquivo .env guarda seu token da brapi e NUNCA deve ir para o GitHub
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual do Python
+.venv/
+venv/
+
+# Arquivos gerados automaticamente pelo Python
+__pycache__/
+*.pyc
+
+# Arquivos do sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

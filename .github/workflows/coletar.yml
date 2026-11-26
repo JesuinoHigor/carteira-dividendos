@@ -1,0 +1,48 @@
+name: Coletar cotações
+
+on:
+  schedule:
+    # Segunda a sexta às 21:00 UTC (18:00 em Brasília), depois do fechamento da B3.
+    # Atenção: o GitHub pode atrasar execuções agendadas em alguns minutos.
+    - cron: "0 21 * * 1-5"
+  workflow_dispatch: {}   # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write         # necessário para o workflow fazer commit/push dos JSONs
+
+concurrency:
+  group: coletar
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código do repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Rodar o coletor
+        env:
+          BRAPI_TOKEN: ${{ secrets.BRAPI_TOKEN }}
+        run: python src/coletar.py
+
+      - name: Fazer commit dos JSONs (só se mudaram)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "Nenhuma mudança nos dados; nada para commitar."
+          else
+            git commit -m "dados: cotações de $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
+            git push
+          fi
