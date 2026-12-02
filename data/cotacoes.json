@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T07:21:27-03:00",
+  "atualizado_em": "2026-12-02T14:13:16-03:00",
   "fonte": "brapi.dev",
   "fonte_proventos": "B3 (sistemaswebb3-listados.b3.com.br)",
   "observacoes": {
@@ -12,14 +12,14 @@
     "BBAS3": {
       "nome": "Banco do Brasil S.A.",
       "preco": 16.68,
-      "variacao_dia_pct": -1.3,
-      "variacao_dia_rs": -0.22,
-      "fechamento_anterior": 16.9,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "variacao_dia_pct": -2.74,
+      "variacao_dia_rs": -0.47,
+      "fechamento_anterior": 17.15,
+      "data_hora_cotacao": "2026-12-02T14:12:30-03:00",
       "maxima_52s": 27.81,
       "minima_52s": 14.02,
-      "dividend_yield_12m_pct": 4.14,
-      "proventos_12m_por_acao": 0.690432,
+      "dividend_yield_12m_pct": 3.71,
+      "proventos_12m_por_acao": 0.618505,
       "proventos_anunciados": [],
       "proventos_recentes": [
         {
@@ -93,28 +93,20 @@
           "data_pagamento": "2025-12-12",
           "data_aprovacao": "2025-11-10",
           "referente_a": "4º Trimestre/2025"
-        },
-        {
-          "tipo": "JCP",
-          "valor_por_acao": 0.07192713139,
-          "data_com": "2025-12-01",
-          "data_pagamento": "2025-12-11",
-          "data_aprovacao": "2025-11-10",
-          "referente_a": "3º Trimestre/2025"
         }
       ],
       "avisos": []
     },
     "TAEE4": {
       "nome": "Transmissora Alianca De Energia Eletrica S.A. Pfd",
-      "preco": 13.98,
-      "variacao_dia_pct": 0.87,
-      "variacao_dia_rs": 0.12,
-      "fechamento_anterior": 13.86,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 13.52,
+      "variacao_dia_pct": 0.82,
+      "variacao_dia_rs": 0.11,
+      "fechamento_anterior": 13.41,
+      "data_hora_cotacao": "2026-12-02T14:09:30-03:00",
       "maxima_52s": 15.71,
       "minima_52s": 12.35,
-      "dividend_yield_12m_pct": 7.45,
+      "dividend_yield_12m_pct": 7.7,
       "proventos_12m_por_acao": 1.041402,
       "proventos_anunciados": [
         {
@@ -174,14 +166,14 @@
   "estudo": {
     "TAEE11": {
       "nome": "Transmissora Alianca De Energia Eletrica S.A. Unit",
-      "preco": 41.53,
-      "variacao_dia_pct": 0.58,
-      "variacao_dia_rs": 0.24,
-      "fechamento_anterior": 41.29,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 40.43,
+      "variacao_dia_pct": 0.37,
+      "variacao_dia_rs": 0.15,
+      "fechamento_anterior": 40.28,
+      "data_hora_cotacao": "2026-12-02T14:12:30-03:00",
       "maxima_52s": 46.91,
       "minima_52s": 36.8,
-      "dividend_yield_12m_pct": 7.52,
+      "dividend_yield_12m_pct": 7.73,
       "proventos_12m_por_acao": 3.124205,
       "proventos_anunciados": [
         {
@@ -239,14 +231,14 @@
     },
     "ISAE4": {
       "nome": "Isa Energia Brasil SA Non-Cum Perp Pfd Registered Shs",
-      "preco": 27.21,
-      "variacao_dia_pct": 1.64,
-      "variacao_dia_rs": 0.44,
-      "fechamento_anterior": 26.77,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 26.75,
+      "variacao_dia_pct": 0.53,
+      "variacao_dia_rs": 0.14,
+      "fechamento_anterior": 26.61,
+      "data_hora_cotacao": "2026-12-02T14:11:30-03:00",
       "maxima_52s": 32.19,
       "minima_52s": 24.38,
-      "dividend_yield_12m_pct": 7.23,
+      "dividend_yield_12m_pct": 7.36,
       "proventos_12m_por_acao": 1.967468,
       "proventos_anunciados": [
         {
@@ -336,14 +328,14 @@
     },
     "CPFE3": {
       "nome": "CPFL Energia S.A.",
-      "preco": 44.55,
-      "variacao_dia_pct": -1.57,
-      "variacao_dia_rs": -0.71,
-      "fechamento_anterior": 45.26,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 44.1,
+      "variacao_dia_pct": 1.01,
+      "variacao_dia_rs": 0.44,
+      "fechamento_anterior": 43.66,
+      "data_hora_cotacao": "2026-12-02T14:09:30-03:00",
       "maxima_52s": 57.21,
       "minima_52s": 40.24,
-      "dividend_yield_12m_pct": 8.38,
+      "dividend_yield_12m_pct": 8.46,
       "proventos_12m_por_acao": 3.731536,
       "proventos_anunciados": [
         {
@@ -360,14 +352,14 @@
     },
     "EGIE3": {
       "nome": "ENGIE Brasil Energia S.A.",
-      "preco": 27.05,
-      "variacao_dia_pct": 2.27,
-      "variacao_dia_rs": 0.6,
-      "fechamento_anterior": 26.45,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 26.24,
+      "variacao_dia_pct": -0.38,
+      "variacao_dia_rs": -0.1,
+      "fechamento_anterior": 26.34,
+      "data_hora_cotacao": "2026-12-02T14:09:30-03:00",
       "maxima_52s": 39.08639526,
       "minima_52s": 24.53,
-      "dividend_yield_12m_pct": 4.14,
+      "dividend_yield_12m_pct": 4.27,
       "proventos_12m_por_acao": 1.12004,
       "proventos_anunciados": [
         {
@@ -401,14 +393,14 @@
     },
     "CMIG4": {
       "nome": "Companhia Energetica de Minas Gerais SA Pfd",
-      "preco": 11.47,
-      "variacao_dia_pct": 1.33,
-      "variacao_dia_rs": 0.15,
-      "fechamento_anterior": 11.32,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 11.29,
+      "variacao_dia_pct": 0,
+      "variacao_dia_rs": 0,
+      "fechamento_anterior": 11.29,
+      "data_hora_cotacao": "2026-12-02T14:12:30-03:00",
       "maxima_52s": 13.87,
       "minima_52s": 9.86,
-      "dividend_yield_12m_pct": 9.93,
+      "dividend_yield_12m_pct": 10.09,
       "proventos_12m_por_acao": 1.139352,
       "proventos_anunciados": [
         {
@@ -506,11 +498,11 @@
     },
     "AURE3": {
       "nome": "Auren Energia SA",
-      "preco": 13.28,
-      "variacao_dia_pct": 0.91,
-      "variacao_dia_rs": 0.12,
-      "fechamento_anterior": 13.16,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 12.41,
+      "variacao_dia_pct": -2.51,
+      "variacao_dia_rs": -0.32,
+      "fechamento_anterior": 12.73,
+      "data_hora_cotacao": "2026-12-02T14:03:30-03:00",
       "maxima_52s": 16.36,
       "minima_52s": 9.64,
       "dividend_yield_12m_pct": 0.0,
@@ -523,11 +515,11 @@
     },
     "SAPR11": {
       "nome": "Companhia de Saneamento do Parana - Sanepar Units Cons of 1 Sh + 4 Pfd Shs",
-      "preco": 35.58,
-      "variacao_dia_pct": -0.7,
-      "variacao_dia_rs": -0.25,
-      "fechamento_anterior": 35.83,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 35.54,
+      "variacao_dia_pct": 0.51,
+      "variacao_dia_rs": 0.18,
+      "fechamento_anterior": 35.36,
+      "data_hora_cotacao": "2026-12-02T14:12:30-03:00",
       "maxima_52s": 48.72,
       "minima_52s": 29.29,
       "dividend_yield_12m_pct": 1.55,
@@ -547,14 +539,14 @@
     },
     "SBSP3": {
       "nome": "Companhia de Saneamento Basico do Estado de Sao Paulo SABESP",
-      "preco": 30.18,
-      "variacao_dia_pct": 0.77,
-      "variacao_dia_rs": 0.23,
-      "fechamento_anterior": 29.95,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 29.56,
+      "variacao_dia_pct": -0.24,
+      "variacao_dia_rs": -0.07,
+      "fechamento_anterior": 29.63,
+      "data_hora_cotacao": "2026-12-02T14:03:30-03:00",
       "maxima_52s": 35.318,
       "minima_52s": 23.17,
-      "dividend_yield_12m_pct": 14.01,
+      "dividend_yield_12m_pct": 14.3,
       "proventos_12m_por_acao": 4.227173,
       "proventos_anunciados": [
         {
@@ -588,14 +580,14 @@
     },
     "BBSE3": {
       "nome": "BB Seguridade Participacoes SA",
-      "preco": 38.16,
-      "variacao_dia_pct": 2.2,
-      "variacao_dia_rs": 0.82,
-      "fechamento_anterior": 37.34,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 36.59,
+      "variacao_dia_pct": -0.6,
+      "variacao_dia_rs": -0.22,
+      "fechamento_anterior": 36.81,
+      "data_hora_cotacao": "2026-12-02T14:12:30-03:00",
       "maxima_52s": 44.34,
       "minima_52s": 33.02,
-      "dividend_yield_12m_pct": 12.03,
+      "dividend_yield_12m_pct": 12.54,
       "proventos_12m_por_acao": 4.590091,
       "proventos_anunciados": [],
       "proventos_recentes": [
@@ -628,14 +620,14 @@
     },
     "CXSE3": {
       "nome": "Caixa Seguridade Participacoes SA",
-      "preco": 20.58,
-      "variacao_dia_pct": 0.29,
-      "variacao_dia_rs": 0.06,
-      "fechamento_anterior": 20.52,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 19.62,
+      "variacao_dia_pct": -2.1,
+      "variacao_dia_rs": -0.42,
+      "fechamento_anterior": 20.04,
+      "data_hora_cotacao": "2026-12-02T14:12:30-03:00",
       "maxima_52s": 22.54,
       "minima_52s": 15.74,
-      "dividend_yield_12m_pct": 6.72,
+      "dividend_yield_12m_pct": 7.04,
       "proventos_12m_por_acao": 1.382128,
       "proventos_anunciados": [],
       "proventos_recentes": [
@@ -684,16 +676,25 @@
     },
     "ITUB4": {
       "nome": "Itau Unibanco Holding SA Pfd",
-      "preco": 43.82,
-      "variacao_dia_pct": 2.55,
-      "variacao_dia_rs": 1.09,
-      "fechamento_anterior": 42.73,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 41.76,
+      "variacao_dia_pct": -1.37,
+      "variacao_dia_rs": -0.58,
+      "fechamento_anterior": 42.34,
+      "data_hora_cotacao": "2026-12-02T14:13:30-03:00",
       "maxima_52s": 50.85,
       "minima_52s": 37.35,
-      "dividend_yield_12m_pct": 7.19,
-      "proventos_12m_por_acao": 3.148735,
-      "proventos_anunciados": [],
+      "dividend_yield_12m_pct": 7.58,
+      "proventos_12m_por_acao": 3.166917,
+      "proventos_anunciados": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-11-30",
+          "data_pagamento": "2027-01-04",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        }
+      ],
       "proventos_recentes": [
         {
           "tipo": "JCP",
@@ -820,14 +821,14 @@
     },
     "SANB11": {
       "nome": "Banco Santander (Brasil) S.A. Units Cons of 1 Sh + 1 Pfd Sh",
-      "preco": 27.5,
-      "variacao_dia_pct": -0.58,
-      "variacao_dia_rs": -0.16,
-      "fechamento_anterior": 27.66,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 27.74,
+      "variacao_dia_pct": 0.14,
+      "variacao_dia_rs": 0.04,
+      "fechamento_anterior": 27.7,
+      "data_hora_cotacao": "2026-12-02T14:13:30-03:00",
       "maxima_52s": 37.83,
       "minima_52s": 23.77,
-      "dividend_yield_12m_pct": 7.9,
+      "dividend_yield_12m_pct": 7.83,
       "proventos_12m_por_acao": 2.17238,
       "proventos_anunciados": [],
       "proventos_recentes": [
@@ -876,14 +877,14 @@
     },
     "BBDC4": {
       "nome": "Banco Bradesco SA Pfd",
-      "preco": 16.05,
-      "variacao_dia_pct": -0.12,
-      "variacao_dia_rs": -0.02,
-      "fechamento_anterior": 16.07,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 15.15,
+      "variacao_dia_pct": -1.75,
+      "variacao_dia_rs": -0.27,
+      "fechamento_anterior": 15.42,
+      "data_hora_cotacao": "2026-12-02T14:13:30-03:00",
       "maxima_52s": 23,
       "minima_52s": 13.44,
-      "dividend_yield_12m_pct": 10.06,
+      "dividend_yield_12m_pct": 10.66,
       "proventos_12m_por_acao": 1.614486,
       "proventos_anunciados": [
         {
@@ -893,6 +894,14 @@
           "data_pagamento": "2027-04-30",
           "data_aprovacao": "2026-09-30",
           "referente_a": "3º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-12-01",
+          "data_pagamento": "2027-01-04",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
         }
       ],
       "proventos_recentes": [
@@ -1007,28 +1016,20 @@
           "data_pagamento": "2026-07-31",
           "data_aprovacao": "2025-12-18",
           "referente_a": "Complementar/2025"
-        },
-        {
-          "tipo": "JCP",
-          "valor_por_acao": 0.018974809,
-          "data_com": "2025-12-01",
-          "data_pagamento": "2026-01-02",
-          "data_aprovacao": "2024-12-05",
-          "referente_a": "Mensal/2025"
         }
       ],
       "avisos": []
     },
     "VIVT3": {
       "nome": "Telefonica Brasil S.A.",
-      "preco": 35.39,
-      "variacao_dia_pct": 1.11,
-      "variacao_dia_rs": 0.39,
-      "fechamento_anterior": 35,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 35.32,
+      "variacao_dia_pct": 2.41,
+      "variacao_dia_rs": 0.83,
+      "fechamento_anterior": 34.49,
+      "data_hora_cotacao": "2026-12-02T14:11:30-03:00",
       "maxima_52s": 43.47,
       "minima_52s": 28.99,
-      "dividend_yield_12m_pct": 6.96,
+      "dividend_yield_12m_pct": 6.97,
       "proventos_12m_por_acao": 2.462756,
       "proventos_anunciados": [
         {
@@ -1043,7 +1044,7 @@
           "tipo": "JCP",
           "valor_por_acao": 0.06258593142,
           "data_com": "2026-03-25",
-          "data_pagamento": "2027-04-30",
+          "data_pagamento": "2026-12-15",
           "data_aprovacao": "2026-03-13",
           "referente_a": "1º Trimestre/2026"
         },
@@ -1126,14 +1127,14 @@
     },
     "TIMS3": {
       "nome": "TIM S.A.",
-      "preco": 22.61,
-      "variacao_dia_pct": 2.96,
-      "variacao_dia_rs": 0.65,
-      "fechamento_anterior": 21.96,
-      "data_hora_cotacao": "2026-12-01T02:38:09-03:00",
+      "preco": 22.11,
+      "variacao_dia_pct": 1.75,
+      "variacao_dia_rs": 0.38,
+      "fechamento_anterior": 21.73,
+      "data_hora_cotacao": "2026-12-02T14:10:30-03:00",
       "maxima_52s": 28.74,
       "minima_52s": 16,
-      "dividend_yield_12m_pct": 6.51,
+      "dividend_yield_12m_pct": 6.66,
       "proventos_12m_por_acao": 1.472341,
       "proventos_anunciados": [
         {
