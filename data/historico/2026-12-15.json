@@ -1,0 +1,323 @@
+{
+  "atualizado_em": "2026-12-15T12:54:23-03:00",
+  "fonte": "brapi.dev",
+  "fonte_proventos": "B3 (sistemaswebb3-listados.b3.com.br)",
+  "observacoes": {
+    "dividend_yield_12m_pct": "Soma dos proventos com data com nos últimos 12 meses dividida pelo preço atual, em %.",
+    "data_com": "Último dia para comprar a ação e ter direito ao provento (lastDatePrior).",
+    "proventos_anunciados": "Proventos ainda não pagos ou com data com de hoje em diante.",
+    "proventos_recentes": "Proventos já pagos com data com nos últimos 12 meses."
+  },
+  "carteira": {
+    "BBAS3": {
+      "nome": "Banco do Brasil S.A.",
+      "preco": 14.96,
+      "variacao_dia_pct": -0.73,
+      "variacao_dia_rs": -0.11,
+      "fechamento_anterior": 15.07,
+      "data_hora_cotacao": "2026-12-15T12:53:30-03:00",
+      "maxima_52s": 27.81,
+      "minima_52s": 14.02,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'BBAS' não encontrada na B3"
+      ]
+    },
+    "TAEE4": {
+      "nome": "Transmissora Alianca De Energia Eletrica S.A. Pfd",
+      "preco": 12.88,
+      "variacao_dia_pct": -0.16,
+      "variacao_dia_rs": -0.02,
+      "fechamento_anterior": 12.9,
+      "data_hora_cotacao": "2026-12-15T12:53:30-03:00",
+      "maxima_52s": 15.71,
+      "minima_52s": 12.35,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'TAEE' não encontrada na B3"
+      ]
+    }
+  },
+  "estudo": {
+    "TAEE11": {
+      "nome": "Transmissora Alianca De Energia Eletrica S.A. Unit",
+      "preco": 38.48,
+      "variacao_dia_pct": -0.36,
+      "variacao_dia_rs": -0.14,
+      "fechamento_anterior": 38.62,
+      "data_hora_cotacao": "2026-12-15T12:56:30-03:00",
+      "maxima_52s": 46.91,
+      "minima_52s": 36.8,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
+      ]
+    },
+    "ISAE4": {
+      "nome": "Isa Energia Brasil SA Non-Cum Perp Pfd Registered Shs",
+      "preco": 25.89,
+      "variacao_dia_pct": 0.66,
+      "variacao_dia_rs": 0.17,
+      "fechamento_anterior": 25.72,
+      "data_hora_cotacao": "2026-12-15T12:57:30-03:00",
+      "maxima_52s": 32.19,
+      "minima_52s": 24.38,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'ISAE' não encontrada na B3"
+      ]
+    },
+    "CPFE3": {
+      "nome": "CPFL Energia S.A.",
+      "preco": 41.8,
+      "variacao_dia_pct": -0.48,
+      "variacao_dia_rs": -0.2,
+      "fechamento_anterior": 42,
+      "data_hora_cotacao": "2026-12-15T12:56:30-03:00",
+      "maxima_52s": 57.21,
+      "minima_52s": 40.24,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'CPFE' não encontrada na B3"
+      ]
+    },
+    "EGIE3": {
+      "nome": "ENGIE Brasil Energia S.A.",
+      "preco": 25.36,
+      "variacao_dia_pct": -0.04,
+      "variacao_dia_rs": -0.01,
+      "fechamento_anterior": 25.37,
+      "data_hora_cotacao": "2026-12-15T12:58:30-03:00",
+      "maxima_52s": 39.08639526,
+      "minima_52s": 24.53,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'EGIE' não encontrada na B3"
+      ]
+    },
+    "CMIG4": {
+      "nome": "Companhia Energetica de Minas Gerais SA Pfd",
+      "preco": 11.18,
+      "variacao_dia_pct": 1.08,
+      "variacao_dia_rs": 0.12,
+      "fechamento_anterior": 11.06,
+      "data_hora_cotacao": "2026-12-15T12:57:30-03:00",
+      "maxima_52s": 13.87,
+      "minima_52s": 9.86,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'CMIG' não encontrada na B3"
+      ]
+    },
+    "AURE3": {
+      "nome": "Auren Energia SA",
+      "preco": 11.8,
+      "variacao_dia_pct": -0.67,
+      "variacao_dia_rs": -0.08,
+      "fechamento_anterior": 11.88,
+      "data_hora_cotacao": "2026-12-15T12:57:30-03:00",
+      "maxima_52s": 16.36,
+      "minima_52s": 9.64,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'AURE' não encontrada na B3"
+      ]
+    },
+    "SAPR11": {
+      "nome": "Companhia de Saneamento do Parana - Sanepar Units Cons of 1 Sh + 4 Pfd Shs",
+      "preco": 34.02,
+      "variacao_dia_pct": 0.29,
+      "variacao_dia_rs": 0.1,
+      "fechamento_anterior": 33.92,
+      "data_hora_cotacao": "2026-12-15T12:58:30-03:00",
+      "maxima_52s": 48.72,
+      "minima_52s": 29.29,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'SAPR' não encontrada na B3"
+      ]
+    },
+    "SBSP3": {
+      "nome": "Companhia de Saneamento Basico do Estado de Sao Paulo SABESP",
+      "preco": 27.68,
+      "variacao_dia_pct": -0.22,
+      "variacao_dia_rs": -0.06,
+      "fechamento_anterior": 27.74,
+      "data_hora_cotacao": "2026-12-15T12:58:30-03:00",
+      "maxima_52s": 35.318,
+      "minima_52s": 23.17,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
+      ]
+    },
+    "BBSE3": {
+      "nome": "BB Seguridade Participacoes SA",
+      "preco": 34.71,
+      "variacao_dia_pct": -0.89,
+      "variacao_dia_rs": -0.31,
+      "fechamento_anterior": 35.02,
+      "data_hora_cotacao": "2026-12-15T12:59:30-03:00",
+      "maxima_52s": 44.34,
+      "minima_52s": 33.02,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
+      ]
+    },
+    "CXSE3": {
+      "nome": "Caixa Seguridade Participacoes SA",
+      "preco": 18.2,
+      "variacao_dia_pct": -1.03,
+      "variacao_dia_rs": -0.19,
+      "fechamento_anterior": 18.39,
+      "data_hora_cotacao": "2026-12-15T13:01:30-03:00",
+      "maxima_52s": 22.54,
+      "minima_52s": 15.74,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'CXSE' não encontrada na B3"
+      ]
+    },
+    "ITUB4": {
+      "nome": "Itau Unibanco Holding SA Pfd",
+      "preco": 38.02,
+      "variacao_dia_pct": -0.83,
+      "variacao_dia_rs": -0.32,
+      "fechamento_anterior": 38.34,
+      "data_hora_cotacao": "2026-12-15T13:01:30-03:00",
+      "maxima_52s": 50.85,
+      "minima_52s": 37.35,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'ITUB' não encontrada na B3"
+      ]
+    },
+    "SANB11": {
+      "nome": "Banco Santander (Brasil) S.A. Units Cons of 1 Sh + 1 Pfd Sh",
+      "preco": 26.29,
+      "variacao_dia_pct": -0.79,
+      "variacao_dia_rs": -0.21,
+      "fechamento_anterior": 26.5,
+      "data_hora_cotacao": "2026-12-15T13:02:30-03:00",
+      "maxima_52s": 37.83,
+      "minima_52s": 23.77,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'SANB' não encontrada na B3"
+      ]
+    },
+    "BBDC4": {
+      "nome": "Banco Bradesco SA Pfd",
+      "preco": 13.59,
+      "variacao_dia_pct": -0.15,
+      "variacao_dia_rs": -0.02,
+      "fechamento_anterior": 13.61,
+      "data_hora_cotacao": "2026-12-15T13:02:30-03:00",
+      "maxima_52s": 23,
+      "minima_52s": 13.44,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'BBDC' não encontrada na B3"
+      ]
+    },
+    "VIVT3": {
+      "nome": "Telefonica Brasil S.A.",
+      "preco": 35.23,
+      "variacao_dia_pct": 0.31,
+      "variacao_dia_rs": 0.11,
+      "fechamento_anterior": 35.12,
+      "data_hora_cotacao": "2026-12-15T13:04:30-03:00",
+      "maxima_52s": 43.47,
+      "minima_52s": 28.99,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): empresa 'VIVT' não encontrada na B3"
+      ]
+    },
+    "TIMS3": {
+      "nome": "TIM S.A.",
+      "preco": 21.67,
+      "variacao_dia_pct": -0.23,
+      "variacao_dia_rs": -0.05,
+      "fechamento_anterior": 21.72,
+      "data_hora_cotacao": "2026-12-15T13:04:30-03:00",
+      "maxima_52s": 28.74,
+      "minima_52s": 16,
+      "dividend_yield_12m_pct": null,
+      "proventos_12m_por_acao": null,
+      "proventos_anunciados": null,
+      "proventos_recentes": null,
+      "avisos": [
+        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
+      ]
+    }
+  },
+  "avisos": [
+    "BBAS3: proventos indisponíveis (B3): empresa 'BBAS' não encontrada na B3",
+    "TAEE4: proventos indisponíveis (B3): empresa 'TAEE' não encontrada na B3",
+    "TAEE11: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
+    "ISAE4: proventos indisponíveis (B3): empresa 'ISAE' não encontrada na B3",
+    "CPFE3: proventos indisponíveis (B3): empresa 'CPFE' não encontrada na B3",
+    "EGIE3: proventos indisponíveis (B3): empresa 'EGIE' não encontrada na B3",
+    "CMIG4: proventos indisponíveis (B3): empresa 'CMIG' não encontrada na B3",
+    "AURE3: proventos indisponíveis (B3): empresa 'AURE' não encontrada na B3",
+    "SAPR11: proventos indisponíveis (B3): empresa 'SAPR' não encontrada na B3",
+    "SBSP3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
+    "BBSE3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
+    "CXSE3: proventos indisponíveis (B3): empresa 'CXSE' não encontrada na B3",
+    "ITUB4: proventos indisponíveis (B3): empresa 'ITUB' não encontrada na B3",
+    "SANB11: proventos indisponíveis (B3): empresa 'SANB' não encontrada na B3",
+    "BBDC4: proventos indisponíveis (B3): empresa 'BBDC' não encontrada na B3",
+    "VIVT3: proventos indisponíveis (B3): empresa 'VIVT' não encontrada na B3",
+    "TIMS3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
+  ]
+}
