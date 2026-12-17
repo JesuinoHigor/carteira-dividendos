@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:41:06-03:00",
+  "atualizado_em": "2026-12-16T23:00:12-03:00",
   "fonte": "brapi.dev",
   "fonte_proventos": "B3 (sistemaswebb3-listados.b3.com.br)",
   "observacoes": {
@@ -11,14 +11,14 @@
   "carteira": {
     "BBAS3": {
       "nome": "Banco do Brasil S.A.",
-      "preco": 14.93,
-      "variacao_dia_pct": -0.93,
-      "variacao_dia_rs": -0.14,
-      "fechamento_anterior": 15.07,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 15.31,
+      "variacao_dia_pct": 2.55,
+      "variacao_dia_rs": 0.38,
+      "fechamento_anterior": 14.93,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 27.81,
       "minima_52s": 14.02,
-      "dividend_yield_12m_pct": 3.84,
+      "dividend_yield_12m_pct": 3.74,
       "proventos_12m_por_acao": 0.572672,
       "proventos_anunciados": [],
       "proventos_recentes": [
@@ -91,14 +91,14 @@
     },
     "TAEE4": {
       "nome": "Transmissora Alianca De Energia Eletrica S.A. Pfd",
-      "preco": 12.81,
-      "variacao_dia_pct": -0.7,
-      "variacao_dia_rs": -0.09,
-      "fechamento_anterior": 12.9,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 12.9,
+      "variacao_dia_pct": 0.7,
+      "variacao_dia_rs": 0.09,
+      "fechamento_anterior": 12.81,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 15.71,
       "minima_52s": 12.35,
-      "dividend_yield_12m_pct": 8.13,
+      "dividend_yield_12m_pct": 8.07,
       "proventos_12m_por_acao": 1.041402,
       "proventos_anunciados": [
         {
@@ -158,14 +158,14 @@
   "estudo": {
     "TAEE11": {
       "nome": "Transmissora Alianca De Energia Eletrica S.A. Unit",
-      "preco": 38.34,
-      "variacao_dia_pct": -0.73,
-      "variacao_dia_rs": -0.28,
-      "fechamento_anterior": 38.62,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 38.59,
+      "variacao_dia_pct": 0.65,
+      "variacao_dia_rs": 0.25,
+      "fechamento_anterior": 38.34,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 46.91,
       "minima_52s": 36.8,
-      "dividend_yield_12m_pct": 8.15,
+      "dividend_yield_12m_pct": 8.1,
       "proventos_12m_por_acao": 3.124205,
       "proventos_anunciados": [
         {
@@ -223,14 +223,14 @@
     },
     "ISAE4": {
       "nome": "Isa Energia Brasil SA Non-Cum Perp Pfd Registered Shs",
-      "preco": 25.72,
-      "variacao_dia_pct": 0,
-      "variacao_dia_rs": 0,
+      "preco": 25.75,
+      "variacao_dia_pct": 0.12,
+      "variacao_dia_rs": 0.03,
       "fechamento_anterior": 25.72,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 32.19,
       "minima_52s": 24.38,
-      "dividend_yield_12m_pct": 8.83,
+      "dividend_yield_12m_pct": 8.82,
       "proventos_12m_por_acao": 2.270043,
       "proventos_anunciados": [
         {
@@ -328,14 +328,14 @@
     },
     "CPFE3": {
       "nome": "CPFL Energia S.A.",
-      "preco": 41.99,
-      "variacao_dia_pct": -0.02,
-      "variacao_dia_rs": -0.01,
-      "fechamento_anterior": 42,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 42.39,
+      "variacao_dia_pct": 0.95,
+      "variacao_dia_rs": 0.4,
+      "fechamento_anterior": 41.99,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 57.21,
       "minima_52s": 40.24,
-      "dividend_yield_12m_pct": 8.89,
+      "dividend_yield_12m_pct": 8.8,
       "proventos_12m_por_acao": 3.731536,
       "proventos_anunciados": [
         {
@@ -352,14 +352,14 @@
     },
     "EGIE3": {
       "nome": "ENGIE Brasil Energia S.A.",
-      "preco": 25.47,
-      "variacao_dia_pct": 0.39,
-      "variacao_dia_rs": 0.1,
-      "fechamento_anterior": 25.37,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 25.87,
+      "variacao_dia_pct": 1.57,
+      "variacao_dia_rs": 0.4,
+      "fechamento_anterior": 25.47,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 39.08639526,
       "minima_52s": 24.53,
-      "dividend_yield_12m_pct": 4.4,
+      "dividend_yield_12m_pct": 4.33,
       "proventos_12m_por_acao": 1.12004,
       "proventos_anunciados": [
         {
@@ -393,14 +393,14 @@
     },
     "CMIG4": {
       "nome": "Companhia Energetica de Minas Gerais SA Pfd",
-      "preco": 11.11,
-      "variacao_dia_pct": 0.45,
-      "variacao_dia_rs": 0.05,
-      "fechamento_anterior": 11.06,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 11.13,
+      "variacao_dia_pct": 0.18,
+      "variacao_dia_rs": 0.02,
+      "fechamento_anterior": 11.11,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 13.87,
       "minima_52s": 9.86,
-      "dividend_yield_12m_pct": 10.26,
+      "dividend_yield_12m_pct": 10.24,
       "proventos_12m_por_acao": 1.139352,
       "proventos_anunciados": [
         {
@@ -498,11 +498,11 @@
     },
     "AURE3": {
       "nome": "Auren Energia SA",
-      "preco": 11.73,
-      "variacao_dia_pct": -1.26,
-      "variacao_dia_rs": -0.15,
-      "fechamento_anterior": 11.88,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 11.9,
+      "variacao_dia_pct": 1.45,
+      "variacao_dia_rs": 0.17,
+      "fechamento_anterior": 11.73,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 16.36,
       "minima_52s": 9.64,
       "dividend_yield_12m_pct": 0.0,
@@ -515,168 +515,659 @@
     },
     "SAPR11": {
       "nome": "Companhia de Saneamento do Parana - Sanepar Units Cons of 1 Sh + 4 Pfd Shs",
-      "preco": 34.14,
-      "variacao_dia_pct": 0.65,
-      "variacao_dia_rs": 0.22,
-      "fechamento_anterior": 33.92,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 34.5,
+      "variacao_dia_pct": 1.05,
+      "variacao_dia_rs": 0.36,
+      "fechamento_anterior": 34.14,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 48.72,
       "minima_52s": 29.29,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 1.6,
+      "proventos_12m_por_acao": 0.552413,
+      "proventos_anunciados": [],
+      "proventos_recentes": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.552412806,
+          "data_com": "2025-12-30",
+          "data_pagamento": "2026-06-26",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "2º Semestre/2025"
+        }
+      ],
+      "avisos": []
     },
     "SBSP3": {
       "nome": "Companhia de Saneamento Basico do Estado de Sao Paulo SABESP",
-      "preco": 27.5,
-      "variacao_dia_pct": -0.87,
-      "variacao_dia_rs": -0.24,
-      "fechamento_anterior": 27.74,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 27.8,
+      "variacao_dia_pct": 1.09,
+      "variacao_dia_rs": 0.3,
+      "fechamento_anterior": 27.5,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 35.318,
       "minima_52s": 23.17,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 15.21,
+      "proventos_12m_por_acao": 4.227173,
+      "proventos_anunciados": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.74985577021,
+          "data_com": "2026-11-10",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-11-05",
+          "referente_a": "Anual/2026"
+        }
+      ],
+      "proventos_recentes": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.83342453884,
+          "data_com": "2026-03-19",
+          "data_pagamento": "2026-04-30",
+          "data_aprovacao": "2026-03-16",
+          "referente_a": "Anual/2025"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 2.64389299,
+          "data_com": "2025-12-23",
+          "data_pagamento": "2026-04-30",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Anual/2025"
+        }
+      ],
+      "avisos": []
     },
     "BBSE3": {
       "nome": "BB Seguridade Participacoes SA",
-      "preco": 34.56,
-      "variacao_dia_pct": -1.31,
-      "variacao_dia_rs": -0.46,
-      "fechamento_anterior": 35.02,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 35.28,
+      "variacao_dia_pct": 2.08,
+      "variacao_dia_rs": 0.72,
+      "fechamento_anterior": 34.56,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 44.34,
       "minima_52s": 33.02,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 13.01,
+      "proventos_12m_por_acao": 4.590091,
+      "proventos_anunciados": [],
+      "proventos_recentes": [
+        {
+          "tipo": "DIVIDENDO",
+          "valor_por_acao": 1.98328466981,
+          "data_com": "2026-08-06",
+          "data_pagamento": "2026-09-03",
+          "data_aprovacao": "2026-06-24",
+          "referente_a": "1º Semestre/2026"
+        },
+        {
+          "tipo": "DIVIDENDO",
+          "valor_por_acao": 2.54996501627,
+          "data_com": "2026-02-12",
+          "data_pagamento": "2026-03-02",
+          "data_aprovacao": "2025-12-17",
+          "referente_a": "2º Semestre/2025"
+        },
+        {
+          "tipo": "RENDIMENTO",
+          "valor_por_acao": 0.05684162552,
+          "data_com": "2026-02-12",
+          "data_pagamento": "2026-03-02",
+          "data_aprovacao": "2025-12-17",
+          "referente_a": "2º Semestre/2025"
+        }
+      ],
+      "avisos": []
     },
     "CXSE3": {
       "nome": "Caixa Seguridade Participacoes SA",
-      "preco": 18.14,
-      "variacao_dia_pct": -1.36,
-      "variacao_dia_rs": -0.25,
-      "fechamento_anterior": 18.39,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 18.65,
+      "variacao_dia_pct": 2.81,
+      "variacao_dia_rs": 0.51,
+      "fechamento_anterior": 18.14,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 22.54,
       "minima_52s": 15.74,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 7.41,
+      "proventos_12m_por_acao": 1.382128,
+      "proventos_anunciados": [],
+      "proventos_recentes": [
+        {
+          "tipo": "DIVIDENDO",
+          "valor_por_acao": 0.35,
+          "data_com": "2026-11-03",
+          "data_pagamento": "2026-11-17",
+          "data_aprovacao": "2026-08-10",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "DIVIDENDO",
+          "valor_por_acao": 0.35,
+          "data_com": "2026-08-03",
+          "data_pagamento": "2026-08-17",
+          "data_aprovacao": "2026-05-07",
+          "referente_a": "1º Trimestre/2026"
+        },
+        {
+          "tipo": "DIVIDENDO",
+          "valor_por_acao": 0.33,
+          "data_com": "2026-04-30",
+          "data_pagamento": "2026-05-15",
+          "data_aprovacao": "2026-01-30",
+          "referente_a": "Complementar/2025"
+        },
+        {
+          "tipo": "DIVIDENDO",
+          "valor_por_acao": 0.35,
+          "data_com": "2026-01-02",
+          "data_pagamento": "2026-01-16",
+          "data_aprovacao": "2025-11-06",
+          "referente_a": "3º Trimestre/2025"
+        },
+        {
+          "tipo": "RENDIMENTO",
+          "valor_por_acao": 0.002128404,
+          "data_com": "2026-01-02",
+          "data_pagamento": "2026-01-16",
+          "data_aprovacao": "2025-11-06",
+          "referente_a": "3º Trimestre/2025"
+        }
+      ],
+      "avisos": []
     },
     "ITUB4": {
       "nome": "Itau Unibanco Holding SA Pfd",
-      "preco": 37.61,
-      "variacao_dia_pct": -1.9,
-      "variacao_dia_rs": -0.73,
-      "fechamento_anterior": 38.34,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 37.97,
+      "variacao_dia_pct": 0.96,
+      "variacao_dia_rs": 0.36,
+      "fechamento_anterior": 37.61,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 50.85,
       "minima_52s": 37.35,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 2.45,
+      "proventos_12m_por_acao": 0.928944,
+      "proventos_anunciados": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-11-30",
+          "data_pagamento": "2027-01-04",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        }
+      ],
+      "proventos_recentes": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-10-30",
+          "data_pagamento": "2026-12-01",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-09-30",
+          "data_pagamento": "2026-11-03",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-08-31",
+          "data_pagamento": "2026-10-01",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-07-31",
+          "data_pagamento": "2026-09-01",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-06-30",
+          "data_pagamento": "2026-08-03",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.36188,
+          "data_com": "2026-06-18",
+          "data_pagamento": "2026-08-28",
+          "data_aprovacao": "2026-05-28",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-05-29",
+          "data_pagamento": "2026-07-01",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-04-30",
+          "data_pagamento": "2026-06-01",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-03-31",
+          "data_pagamento": "2026-05-04",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.34888,
+          "data_com": "2026-03-19",
+          "data_pagamento": "2026-08-28",
+          "data_aprovacao": "2026-02-26",
+          "referente_a": "1º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-02-27",
+          "data_pagamento": "2026-04-01",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2026-01-30",
+          "data_pagamento": "2026-03-02",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018182,
+          "data_com": "2025-12-30",
+          "data_pagamento": "2026-02-02",
+          "data_aprovacao": "2025-12-09",
+          "referente_a": "Mensal/2026"
+        }
+      ],
+      "avisos": []
     },
     "SANB11": {
       "nome": "Banco Santander (Brasil) S.A. Units Cons of 1 Sh + 1 Pfd Sh",
-      "preco": 26.2,
-      "variacao_dia_pct": -1.13,
-      "variacao_dia_rs": -0.3,
-      "fechamento_anterior": 26.5,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 25.85,
+      "variacao_dia_pct": -1.34,
+      "variacao_dia_rs": -0.35,
+      "fechamento_anterior": 26.2,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 37.83,
       "minima_52s": 23.77,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 8.4,
+      "proventos_12m_por_acao": 2.17238,
+      "proventos_anunciados": [],
+      "proventos_recentes": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.40100389962,
+          "data_com": "2026-10-20",
+          "data_pagamento": "2026-11-09",
+          "data_aprovacao": "2026-10-09",
+          "referente_a": "3º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.53469394398,
+          "data_com": "2026-07-21",
+          "data_pagamento": "2026-08-06",
+          "data_aprovacao": "2026-07-10",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.5347008362,
+          "data_com": "2026-04-20",
+          "data_pagamento": "2026-05-07",
+          "data_aprovacao": "2026-04-10",
+          "referente_a": "1º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.53586362441,
+          "data_com": "2026-01-20",
+          "data_pagamento": "2026-02-05",
+          "data_aprovacao": "2026-01-09",
+          "referente_a": "1º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.16611772357,
+          "data_com": "2026-01-02",
+          "data_pagamento": "2026-02-05",
+          "data_aprovacao": "2025-12-22",
+          "referente_a": "4º Trimestre/2025"
+        }
+      ],
+      "avisos": []
     },
     "BBDC4": {
       "nome": "Banco Bradesco SA Pfd",
-      "preco": 13.49,
-      "variacao_dia_pct": -0.88,
-      "variacao_dia_rs": -0.12,
-      "fechamento_anterior": 13.61,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 13.81,
+      "variacao_dia_pct": 2.37,
+      "variacao_dia_rs": 0.32,
+      "fechamento_anterior": 13.49,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 23,
       "minima_52s": 13.44,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 11.69,
+      "proventos_12m_por_acao": 1.614486,
+      "proventos_anunciados": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.35624459,
+          "data_com": "2026-10-13",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-09-30",
+          "referente_a": "3º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-12-01",
+          "data_pagamento": "2027-01-04",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        }
+      ],
+      "proventos_recentes": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-11-03",
+          "data_pagamento": "2026-12-01",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-10-01",
+          "data_pagamento": "2026-11-03",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-09-01",
+          "data_pagamento": "2026-10-01",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-08-03",
+          "data_pagamento": "2026-09-01",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.346894939,
+          "data_com": "2026-07-03",
+          "data_pagamento": "2026-09-15",
+          "data_aprovacao": "2026-06-23",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-07-01",
+          "data_pagamento": "2026-08-03",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-06-01",
+          "data_pagamento": "2026-07-01",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-05-04",
+          "data_pagamento": "2026-06-01",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.297338519,
+          "data_com": "2026-04-06",
+          "data_pagamento": "2026-09-15",
+          "data_aprovacao": "2026-03-25",
+          "referente_a": "1º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-04-01",
+          "data_pagamento": "2026-05-04",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-03-02",
+          "data_pagamento": "2026-04-01",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-02-02",
+          "data_pagamento": "2026-03-02",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.018974809,
+          "data_com": "2026-01-02",
+          "data_pagamento": "2026-02-02",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.386309823,
+          "data_com": "2025-12-29",
+          "data_pagamento": "2026-07-31",
+          "data_aprovacao": "2025-12-18",
+          "referente_a": "Complementar/2025"
+        }
+      ],
+      "avisos": []
     },
     "VIVT3": {
       "nome": "Telefonica Brasil S.A.",
-      "preco": 34.96,
-      "variacao_dia_pct": -0.46,
-      "variacao_dia_rs": -0.16,
-      "fechamento_anterior": 35.12,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 34.95,
+      "variacao_dia_pct": -0.03,
+      "variacao_dia_rs": -0.01,
+      "fechamento_anterior": 34.96,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 43.47,
       "minima_52s": 28.99,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 7.05,
+      "proventos_12m_por_acao": 2.462756,
+      "proventos_anunciados": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.10170213856,
+          "data_com": "2026-02-23",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-02-12",
+          "referente_a": "Mensal/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.11421932485,
+          "data_com": "2026-04-27",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-04-15",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.18775779427,
+          "data_com": "2026-05-27",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-05-15",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.07197382114,
+          "data_com": "2026-06-26",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-06-15",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.15646482856,
+          "data_com": "2026-07-27",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-07-16",
+          "referente_a": "3º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.10952537999,
+          "data_com": "2026-08-26",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-08-14",
+          "referente_a": "3º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.15646482856,
+          "data_com": "2026-09-25",
+          "data_pagamento": "2027-04-30",
+          "data_aprovacao": "2026-09-14",
+          "referente_a": "3º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.1408183457,
+          "data_com": "2026-10-26",
+          "data_pagamento": null,
+          "data_aprovacao": "2026-10-14",
+          "referente_a": "4º Trimestre/2026"
+        }
+      ],
+      "proventos_recentes": [
+        {
+          "tipo": "REST CAP DIN",
+          "valor_por_acao": 1.25171862845,
+          "data_com": "2026-05-22",
+          "data_pagamento": "2026-07-14",
+          "data_aprovacao": "2026-03-12",
+          "referente_a": "Anual/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.06258593142,
+          "data_com": "2026-03-25",
+          "data_pagamento": "2026-12-15",
+          "data_aprovacao": "2026-03-13",
+          "referente_a": "1º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.10952537999,
+          "data_com": "2025-12-29",
+          "data_pagamento": "2026-04-14",
+          "data_aprovacao": "2025-12-16",
+          "referente_a": "4º Trimestre/2025"
+        }
+      ],
+      "avisos": []
     },
     "TIMS3": {
       "nome": "TIM S.A.",
-      "preco": 21.37,
-      "variacao_dia_pct": -1.61,
-      "variacao_dia_rs": -0.35,
-      "fechamento_anterior": 21.72,
-      "data_hora_cotacao": "2026-12-15T18:00:00-03:00",
+      "preco": 21.2,
+      "variacao_dia_pct": -0.8,
+      "variacao_dia_rs": -0.17,
+      "fechamento_anterior": 21.37,
+      "data_hora_cotacao": "2026-12-16T18:00:00-03:00",
       "maxima_52s": 28.74,
       "minima_52s": 16,
-      "dividend_yield_12m_pct": null,
-      "proventos_12m_por_acao": null,
-      "proventos_anunciados": null,
-      "proventos_recentes": null,
-      "avisos": [
-        "proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
-      ]
+      "dividend_yield_12m_pct": 6.95,
+      "proventos_12m_por_acao": 1.472341,
+      "proventos_anunciados": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.2166801148,
+          "data_com": "2026-09-22",
+          "data_pagamento": "2027-01-22",
+          "data_aprovacao": "2026-09-17",
+          "referente_a": "3º Trimestre/2026"
+        }
+      ],
+      "proventos_recentes": [
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.1674573219,
+          "data_com": "2026-06-22",
+          "data_pagamento": "2026-07-22",
+          "data_aprovacao": "2026-06-17",
+          "referente_a": "2º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.1632708888,
+          "data_com": "2026-03-23",
+          "data_pagamento": "2026-04-22",
+          "data_aprovacao": "2026-03-18",
+          "referente_a": "1º Trimestre/2026"
+        },
+        {
+          "tipo": "JCP",
+          "valor_por_acao": 0.1757968072,
+          "data_com": "2025-12-22",
+          "data_pagamento": "2026-06-30",
+          "data_aprovacao": "2025-12-16",
+          "referente_a": "4º Trimestre/2025"
+        },
+        {
+          "tipo": "DIVIDENDO",
+          "valor_por_acao": 0.7491354635,
+          "data_com": "2025-12-19",
+          "data_pagamento": "2025-12-30",
+          "data_aprovacao": "2025-12-16",
+          "referente_a": "Anual/2025"
+        }
+      ],
+      "avisos": []
     }
   },
   "avisos": [
-    "AURE3: a B3 não listou proventos recentes para este ticker",
-    "SAPR11: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "SBSP3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "BBSE3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "CXSE3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "ITUB4: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "SANB11: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "BBDC4: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "VIVT3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)",
-    "TIMS3: proventos indisponíveis (B3): falha de conexão: HTTPSConnectionPool(host='sistemaswebb3-listados.b3.com.br', port=443): Read timed out. (read timeout=30)"
+    "AURE3: a B3 não listou proventos recentes para este ticker"
   ]
 }
