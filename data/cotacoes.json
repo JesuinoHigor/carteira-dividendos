@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T23:11:01-03:00",
+  "atualizado_em": "2026-12-24T23:04:57-03:00",
   "fonte": "brapi.dev",
   "fonte_proventos": "B3 (sistemaswebb3-listados.b3.com.br)",
   "observacoes": {
@@ -391,8 +391,8 @@
       "data_hora_cotacao": "2026-12-23T18:00:00-03:00",
       "maxima_52s": 13.87,
       "minima_52s": 9.86,
-      "dividend_yield_12m_pct": 11.23,
-      "proventos_12m_por_acao": 1.220671,
+      "dividend_yield_12m_pct": 9.05,
+      "proventos_12m_por_acao": 0.983868,
       "proventos_anunciados": [
         {
           "tipo": "JCP",
@@ -482,14 +482,6 @@
           "data_com": "2026-04-30",
           "data_pagamento": "2026-06-30",
           "data_aprovacao": "2026-04-30",
-          "referente_a": "Anual/2025"
-        },
-        {
-          "tipo": "JCP",
-          "valor_por_acao": 0.11840131614,
-          "data_com": "2025-12-23",
-          "data_pagamento": "2026-06-30",
-          "data_aprovacao": "2025-12-18",
           "referente_a": "Anual/2025"
         }
       ],
@@ -545,8 +537,8 @@
       "data_hora_cotacao": "2026-12-23T18:00:00-03:00",
       "maxima_52s": 35.318,
       "minima_52s": 23.17,
-      "dividend_yield_12m_pct": 15.33,
-      "proventos_12m_por_acao": 4.227173,
+      "dividend_yield_12m_pct": 5.74,
+      "proventos_12m_por_acao": 1.58328,
       "proventos_anunciados": [
         {
           "tipo": "JCP",
@@ -564,14 +556,6 @@
           "data_com": "2026-03-19",
           "data_pagamento": "2026-04-30",
           "data_aprovacao": "2026-03-16",
-          "referente_a": "Anual/2025"
-        },
-        {
-          "tipo": "JCP",
-          "valor_por_acao": 2.64389299,
-          "data_com": "2025-12-23",
-          "data_pagamento": "2026-04-30",
-          "data_aprovacao": "2025-12-18",
           "referente_a": "Anual/2025"
         }
       ],
